@@ -1,55 +1,33 @@
 // Question: https://leetcode.com/problems/apply-discount-every-n-orders/description/
 
 class Cashier {
-    private boolean isTest;
-    private double discountedRate;
-    private int[] price;
-    private int[] product;
-    private int largest;
+    private double ratioAfterDiscount;
+    private int[] pricesToProductMap;
+    private int countCustomers;
     private int n;
-    private int totalOrders;
 
     public Cashier(int n, int discount, int[] products, int[] prices) {
-        discountedRate = 1.0 - (discount / 100.0);
-        isTest = false;
-        largest = 0;
-        price = new int[201];
+        countCustomers = 0;
+        pricesToProductMap = new int[201];
+        ratioAfterDiscount = (100.0 - (double) discount) / 100.0;
         this.n = n;
-        totalOrders = 0;
 
-        Arrays.fill(price, -1);
-        for (int i = 0; i < prices.length; i++) {
-            largest = Math.max(largest, products[i]);
-            price[products[i]] = prices[i];
-        }
-        if (isTest) {
-            System.out.println("------------------------------------------------------------------------------------------");
-            System.out.println("price: " + Arrays.toString(Arrays.copyOfRange(price, 0, largest + 1)));
+        for (int i = 0; i < products.length; i++) {
+            pricesToProductMap[products[i]] = prices[i];
         }
     }
 
     public double getBill(int[] product, int[] amount) {
-        boolean isDiscountApplied = false;
-        double bill = 0;
-        int total = amount.length;
+        double result = 0;
 
-        for (int i = 0; i < total; i++) {
-            bill += amount[i] * price[product[i]];
+        for (int j = 0; j < product.length; j++) {
+            result += pricesToProductMap[product[j]] * amount[j];
         }
-        if (++totalOrders % n == 0) {
-            bill *= discountedRate;
-            isDiscountApplied = true;
-            totalOrders = 0;
-        }
-        if (isTest) {
-            System.out.println("------------------------------------------------------------------------------------------");
-            System.out.println("product: " + Arrays.toString(product) + ", amount: " + Arrays.toString(amount) + "\nbill: " + bill);
-            if (isDiscountApplied) {
-                System.out.println(" * applied discount");
-            }
+        if (++countCustomers % n == 0) {
+            result *= ratioAfterDiscount;
         }
 
-        return bill;
+        return result;
     }
 }
 

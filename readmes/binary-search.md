@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 79/356.
+Completed: 80/356.
 
 ## Submissions
 ### Easy
@@ -92,6 +92,7 @@ Completed: 79/356.
 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/description/)                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SingleElementInASortedArray.java)                     | 0ms     | 100.00% |
 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/description/)                                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SubarrayProductLessThanK.java)                        | 3ms     | 99.36%  |
 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/description/)                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SumOfSquareNumbers.java)                              | 4ms     | 85.20%  |
+| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/description/)                                                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/TimeMap.java)                                              | 169ms    | 8.30%   |
 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/)                                             | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/TwoSumIIInputArrayIsSorted.java)                      | 2ms     | 95.68%  |
 
 ### Hard

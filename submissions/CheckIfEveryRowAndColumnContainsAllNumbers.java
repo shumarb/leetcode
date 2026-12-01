@@ -1,7 +1,5 @@
 // Question: https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/description/
 
-import java.util.Arrays;
-
 class CheckIfEveryRowAndColumnContainsAllNumbers {
     public boolean checkValid(int[][] matrix) {
         int n = matrix.length;
@@ -39,6 +37,7 @@ class CheckIfEveryRowAndColumnContainsAllNumbers {
 
     private boolean isValid(int[] arr, int n) {
         int[] freqArr = new int[n + 1];
+
         for (int element: arr) {
             if (element >= 1 && element <= n) {
                 freqArr[element]++;
@@ -49,6 +48,7 @@ class CheckIfEveryRowAndColumnContainsAllNumbers {
                 return false;
             }
         }
+
         return true;
     }
 }

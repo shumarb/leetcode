@@ -2,28 +2,41 @@
 
 class CountHillsAndValleysInAnArray {
     public int countHillValley(int[] nums) {
-        List<Integer> list = new ArrayList<>();
         boolean isTest = false;
-        int n = nums.length;
+        int[] list = new int[101];
+        int index = 0;
         int result = 0;
+        int totalElements = nums.length;
 
-        list.add(nums[0]);
-        for (int i = 1; i < n - 1; i++) {
+        list[index++] = nums[0];
+        for (int i = 1; i < totalElements - 1; i++) {
             int e = nums[i];
-            if (e != list.get(list.size() - 1)) {
-                list.add(e);
+            if (e != list[index - 1]) {
+                list[index++] = e;
             }
         }
-        list.add(nums[n - 1]);
+        list[index++] = nums[totalElements - 1];
         if (isTest) {
-            System.out.println("list: " + list);
+            System.out.println("list: " + Arrays.toString(Arrays.copyOfRange(list, 0, index)));
         }
 
-        for (int i = 1; i < list.size() - 1; i++) {
-            int e = list.get(i);
-            if (e > list.get(i - 1) && e > list.get(i + 1)) {
+        if (index <= 2) {
+            return 0;
+        }
+
+        for (int i = 1; i < index - 1; i++) {
+            int e = list[i];
+            if (e < list[i - 1] && e < list[i + 1]) {
+                if (isTest) {
+                    System.out.println(" * valley: " + e);
+                }
+
                 result++;
-            } else if (e < list.get(i - 1) && e < list.get(i + 1)) {
+            } else if (e > list[i - 1] && e > list[i + 1]) {
+                if (isTest) {
+                    System.out.println(" * hill: " + e);
+                }
+
                 result++;
             }
         }

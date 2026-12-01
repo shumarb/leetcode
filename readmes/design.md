@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 49/134.
+Completed: 50/134.
 
 ## Submissions
 ### Easy
@@ -29,7 +29,7 @@ Completed: 49/134.
 ### Medium
 | Question                                                                                                                                | Submission                                                                                        | Runtime | Rank    |
 |-----------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|---------|---------|
-| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/)                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/Cashier.java)                    | 113ms   | 100.00% |
+| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/)                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/Cashier.java)                    | 104ms   | 100.00% |
 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/description/)                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BinarySearchTreeIterator.java)   | 16ms    | 99.65%  |
 | [Complete Binary Tree Inserter](https://leetcode.com/problems/complete-binary-tree-inserter/description/)                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CBTInserter.java)                | 15ms    | 74.59%  |
 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/WordDictionary.java)             | 162ms   | 94.15%  |
@@ -66,6 +66,7 @@ Completed: 49/134.
 | [Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/description/)                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SmallestInfiniteSet.java)        | 9ms    | 100.00% |
 | [Stock Price Fluctuation](https://leetcode.com/problems/stock-price-fluctuation/description/)                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/StockPrice.java)                 | 109ms   | 52.64%  |
 | [Subrectangle Queries](https://leetcode.com/problems/subrectangle-queries/description/)                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SubrectangleQueries.java)        | 21ms    | 79.65%  |
+| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/description/)                                                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/TimeMap.java)                                              | 169ms    | 8.30%   |
 
 ### Hard
 | Question                                                                                                                                      | Submission                                                                                               | Runtime | Rank   |
