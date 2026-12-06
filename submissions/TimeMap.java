@@ -1,67 +1,52 @@
 // Question: https://leetcode.com/problems/time-based-key-value-store/description/
 
 class TimeMap {
-    private Map<String, TreeMap<Integer, String>> map;
-    private boolean isTest;
+    private Map<String, List<Pair>> map;
 
     public TimeMap() {
-        isTest = false;
         map = new HashMap<>();
     }
 
     public void set(String key, String value, int timestamp) {
-        if (isTest) {
-            System.out.println("set | key: " + value + ", timestamp: " + timestamp);
-            print("\nbefore, map:");
-        }
-
-        map.putIfAbsent(key, new TreeMap<Integer, String>());
-        map.get(key).put(timestamp, value);
-
-        if (isTest) {
-            print("\nafter, map:");
-            System.out.println("--------------------------------------------");
-        }
+        map.computeIfAbsent(key, k -> new ArrayList<>()).add(new Pair(timestamp, value));
     }
 
     public String get(String key, int timestamp) {
         String result = "";
 
-        if (isTest) {
-            System.out.println("get | key: " + key + ", timestamp: " + timestamp);
-            print("\nmap:");
-        }
         if (map.containsKey(key)) {
-            TreeMap<Integer, String> subMap = map.get(key);
-            Integer largestKeyValue = subMap.floorKey(timestamp);
+            List<Pair> list = map.get(key);
+            int left = 0;
+            int right = list.size() - 1;
 
-            if (isTest) {
-                System.out.println("\n * subMap: " + subMap + "\n * largestKeyValue: " + largestKeyValue);
-            }
+            while (left <= right) {
+                int mid = left + (right - left) / 2;
+                Pair current = list.get(mid);
+                int currentTimestamp = current.timestamp;
 
-            if (largestKeyValue != null) {
-                result = subMap.get(largestKeyValue);
+                if (currentTimestamp <= timestamp) {
+                    result = current.value;
+                    left = mid + 1;
+
+                } else {
+                    right = mid - 1;
+                }
             }
-        }
-        if (isTest) {
-            System.out.println("\nresult: " + result + "\n--------------------------------------------");
         }
 
         return result;
     }
-
-    private void print(String s) {
-        System.out.println(s);
-        for (String key: map.keySet()) {
-            System.out.println(" * key: " + key);
-            TreeMap<Integer, String> subMap = map.get(key);
-            for (Integer k: subMap.keySet()) {
-                System.out.println(" ** k: " + k + ", v: " + subMap.get(k));
-            }
-        }
-    }
 }
 
+class Pair {
+    String value;
+    int timestamp;
+
+    public Pair(int timestamp, String value) {
+        this.timestamp = timestamp;
+        this.value = value;
+    }
+}
 /**
  * Your TimeMap object will be instantiated and called as such:
  * TimeMap obj = new TimeMap();

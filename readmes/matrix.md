@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 94/285.
+Completed: 95/285.
 
 ## Submissions
 ### Easy
@@ -26,6 +26,7 @@ Completed: 94/285.
 | [Delete Greatest Value in Each Row](https://leetcode.com/problems/delete-greatest-value-in-each-row/description/)                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/DeleteGreatestValueInEachRow.java)                     | 4ms     | 91.17%  |
 | [Design Neighbor Sum Service](https://leetcode.com/problems/design-neighbor-sum-service/description/)                                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/NeighborSum.java)                                      | 15ms    | 96.61%  |
 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/DetermineWhetherMatrixCanBeObtainedByRotation.java)    | 0ms     | 100.00% |
+| [Find Champion I](https://leetcode.com/problems/find-champion-i/description/)                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindChampionI.java)                                        | 2ms     | 23.21%  |
 | [Find Missing and Repeated Values](https://leetcode.com/problems/find-missing-and-repeated-values/description)                                              | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindMissingAndRepeatedValues.java)                     | 1ms     | 100.00% |
 | [Find Winner on a Tic Tac Toe Game](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/description/)                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindWinnerOnATicTacToeGame.java)                       | 0ms     | 100.00% |
 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/description/)                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheDegreeOfEachVertex.java)                        | 1ms     | 100.00% |
@@ -110,6 +111,7 @@ Completed: 94/285.
 | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/description/)                                                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SumInAMatrix.java)                                   | 13ms    | 99.35%  |
 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/description/)                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SurroundedRegions.java)                              | 2ms     | 76.85%  |
 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/description/)                                                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/UniquePathsII.java)                                  | 0ms     | 100.00% |
+| [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/)                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ValidSudoku.java)                                         | 1ms     | 84.98% |
 | [Word Search](https://leetcode.com/problems/word-search/description/)                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/WordSearch.java)                                     | 76ms    | 96.95%  |
 
 ### Hard

@@ -3,38 +3,46 @@
 class LongestSubsequenceWithLimitedSum {
     public int[] answerQueries(int[] nums, int[] queries) {
         boolean isTest = false;
-        int n = queries.length;
-        int[] answer = new int[n];
+        int n = nums.length;
+        int q = queries.length;
+        int[] result = new int[q];
 
         Arrays.sort(nums);
-        for (int i = 0; i < n; i++) {
-            int count = 0;
-            int j = 0;
-            int limit = queries[i];
-            int sum = 0;
-
-            if (isTest) {
-                System.out.println("i: " + i + ", limit: " + limit);
-            }
-            while (j < nums.length && (sum + nums[j]) <= limit) {
-                if (isTest) {
-                    System.out.println("\n * before, sum: " + sum + ", count: " + count + "\n ** counting: " + nums[j]);
-                }
-                sum += nums[j];
-                count++;
-                j++;
-                if (isTest) {
-                    System.out.println(" * after, sum: " + sum + ", count: " + count);
-                }
-            }
-            if (isTest) {
-                System.out.println("\n ** answer[" + i + "]: " + count);
-                System.out.println("-----------------------------------------------");
-            }
-
-            answer[i] = count;
+        for (int i = 1; i < n; i++) {
+            nums[i] += nums[i - 1];
+        }
+        if (isTest) {
+            System.out.println("sorted nums + prefix: " + Arrays.toString(nums));
+            System.out.println("------------------------------------");
         }
 
-        return answer;
+        for (int i = 0; i < q; i++) {
+            int index = -1;
+            int left = 0;
+            int key = queries[i];
+            int right = n - 1;
+
+            while (left <= right) {
+                int mid = left + (right - left) / 2;
+
+                if (nums[mid] <= key) {
+                    index = mid;
+                    left = mid + 1;
+
+                } else {
+                    right = mid - 1;
+                }
+            }
+            if (isTest) {
+                System.out.println(" * key: " + key + ", index of number <= " + key + ": " + index);
+            }
+
+            result[i] = index + 1;
+        }
+        if (isTest) {
+            System.out.println("------------------------------------\nresult: " + Arrays.toString(result));
+        }
+
+        return result;
     }
 }

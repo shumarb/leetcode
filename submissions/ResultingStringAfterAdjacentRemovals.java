@@ -3,23 +3,38 @@
 class ResultingStringAfterAdjacentRemovals {
     public String resultingString(String s) {
         StringBuilder result = new StringBuilder();
+        boolean isTest = false;
 
-        for (char c: s.toCharArray()) {
-            if (result.length() > 0) {
-                char top = result.charAt(result.length() - 1);
-                int absoluteDifference = Math.abs(top - c);
+        if (isTest) {
+            System.out.println("s: " + s + "\n-----------------------------------");
+        }
+        for (char incoming: s.toCharArray()) {
+            if (isTest) {
+                System.out.println("incoming: " + incoming + "\n * before: " + result);
+            }
 
-                if (absoluteDifference == 1 || absoluteDifference == 25) {
-                    /**
-                     1.  If adjacent pair (incoming + last character of result),
-                         remove last character of result and skip appending c.
-                     */
-                    result.deleteCharAt(result.length() - 1);
-                    continue;
+            if (result.isEmpty()) {
+                result.append(incoming);
+
+            } else {
+                int n = result.length();
+                char last = result.charAt(n - 1);
+                int absoluteDifference = Math.abs(last - incoming);
+
+                if (absoluteDifference == 25 || absoluteDifference == 1) {
+                    result.setLength(n - 1);
+
+                } else {
+                    result.append(incoming);
                 }
             }
 
-            result.append(c);
+            if (isTest) {
+                System.out.println(" * after: " + result + "\n");
+            }
+        }
+        if (isTest) {
+            System.out.print("-----------------------------------\nresult: " + result);
         }
 
         return result.toString();
