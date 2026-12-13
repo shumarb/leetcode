@@ -9,7 +9,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 21/75.
+Completed: 23/75.
 
 ## Submissions
 ### Array / String
@@ -55,7 +55,6 @@ Completed: 21/75.
 | Question                                                                                                | Submission                                                                                      | Runtime | Rank    |
 |---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------|---------|
 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MaximumDepthOfBinaryTree.java) | 0ms     | 100.00% |
-| [Number of Provinces](https://leetcode.com/problems/number-of-provinces/description/)                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/NumberOfProvinces.java)        | 0ms     | 100.00% |
 
 ### Binary Tree - BFS
 | Question                                                                                                            | Submission                                                                                          | Runtime | Rank   |
@@ -66,8 +65,22 @@ Completed: 21/75.
 ### Binary Search Tree
 | Question                                                                                                    | Submission                                                                                       | Runtime | Rank    |
 |-------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------|---------|
-| [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/GuessNumberHigherOrLower.java)  | 0ms     | 100.00% |
 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SearchInABinarySearchTree.java) | 0ms     | 100.00% |
+
+### Graph - DFS
+| Question                                                                                                | Submission                                                                                      | Runtime | Rank    |
+|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------|---------|
+| [Number of Provinces](https://leetcode.com/problems/number-of-provinces/description/)                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/NumberOfProvinces.java)        | 0ms     | 100.00% |
+
+### Binary Search
+| Question                                                                                                    | Submission                                                                                       | Runtime | Rank    |
+|-------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------|---------|
+| [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/GuessNumberHigherOrLower.java)  | 0ms     | 100.00% |
+
+### DP - Multidimensional
+| Question                                                                            | Submission                                                                               | Runtime | Rank   |
+|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------|--------|
+| [Unique Paths](https://leetcode.com/problems/unique-paths/description/)                                                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/UniquePaths.java)                                                     | 0ms     | 100.00% |
 
 ### Monotonic Stack
 | Question                                                                            | Submission                                                                               | Runtime | Rank   |

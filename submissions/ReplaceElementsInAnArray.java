@@ -3,17 +3,9 @@
 class ReplaceElementsInAnArray {
     public int[] arrayChange(int[] nums, int[][] operations) {
         boolean isTest = false;
-        int[] elementIndexMap;
-        int largest = 0;
+        int[] elementIndexMap = new int[1000001];
         int len = nums.length;
 
-        for (int number: nums) {
-            largest = Math.max(largest, number);
-        }
-        for (int[] row: operations) {
-            largest = Math.max(largest, Math.max(row[0], row[1]));
-        }
-        elementIndexMap = new int[largest + 1];
         for (int i = 0; i < len; i++) {
             elementIndexMap[nums[i]] = i;
         }
