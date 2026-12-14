@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 66/687.
+Completed: 67/687.
 
 ## Submissions
 ### Easy
@@ -36,6 +36,7 @@ Completed: 66/687.
 | [01 Matrix](https://leetcode.com/problems/01-matrix/description/)                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ZeroOneMatrix.java)                                  | 13ms    | 92.93%  |
 | [Arithmetic Slices](https://leetcode.com/problems/arithmetic-slices/description/)                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ArithmeticSlices.java)                               | 0ms     | 100.00% |
 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/description/)                                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BeautifulArrangement.java)                           | 39ms    | 69.34%  |
+| [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/description/)                                                                                                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ClimbingStairsII.java)                                                  | 9ms     | 66.16% |
 | [Coin Change](https://leetcode.com/problems/coin-change/description/)                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CoinChange.java)                                     | 24ms    | 31.86%  |
 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/description/)                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CoinChangeTwo.java)                                  | 7ms     | 71.94%  |
 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/description/)                                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CombinationSumFour.java)                             | 1ms     | 71.15%  |
