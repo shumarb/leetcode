@@ -2,50 +2,26 @@
 
 class CountPairsWithEqualDigitSumAndIndexGap {
     public long countPairs(int[] nums, int d) {
-        Map<Integer, List<Integer>> map = new HashMap<>();
-        boolean isTest = false;
+        int[] count = new int[82];
         int n = nums.length;
-        int[] digitSum = new int[n];
         long result = 0;
 
-        for (int i = 0; i < n; i++) {
-            int e = nums[i];
-            int sum = 0;
+        for (int j = d; j < n; j++) {
+            int i = j - d;
 
-            while (e > 0) {
-                sum += e % 10;
-                e /= 10;
-            }
-
-            digitSum[i] = sum;
+            count[getDigitSum(nums[i])]++;
+            result += count[getDigitSum(nums[j])];
         }
-        for (int i = 0; i < n; i++) {
-            int key = digitSum[i];
-            if (!map.containsKey(key)) {
-                map.put(key, new ArrayList<>());
-            }
-            map.get(key).add(i);
-        }
-        if (isTest) {
-            System.out.println("d: " + d + "\n\nnums: " + Arrays.toString(nums) + "\n\ndigitSum: " + Arrays.toString(digitSum) + "\n\nmap: ");
-        }
-        for (List<Integer> indices: map.values()) {
-            int k = indices.size();
 
-            for (int i = 0; i < k; i++) {
-                int target = indices.get(i) + d;
+        return result;
+    }
 
-                int indexLimit = Collections.binarySearch(indices, target);
+    private int getDigitSum(int e) {
+        int result = 0;
 
-                if (indexLimit < 0) {
-                    indexLimit = -indexLimit - 1;
-                }
-
-                result += k - indexLimit;
-            }
-        }
-        if (isTest) {
-            System.out.println("-------------------------------------------------------------------\nresult: " + result);
+        while (e > 0) {
+            result += e % 10;
+            e /= 10;
         }
 
         return result;

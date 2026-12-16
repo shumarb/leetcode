@@ -16,7 +16,7 @@ Completed: 5/32.
 ### Easy
 | Question                                                                                                                                                  | Submission                                                                                                         | Runtime | Rank   |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|---------|--------|
-| [Count Prefix and Suffix Pairs I](https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/description/)                                             | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CountPrefixAndSuffixPairsOne.java)                | 2ms     | 99.94% |
+| [Count Prefix and Suffix Pairs I](https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CountPrefixAndSuffixPairsI.java) | 2ms     | 100.00% |
 
 ### Medium
 | Question                                                                                                                                                  | Submission                                                                                                         | Runtime | Rank   |

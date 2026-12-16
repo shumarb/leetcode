@@ -26,7 +26,7 @@ class FindAllGroupsOfFarmland {
                     continue;
                 }
 
-                int[] coordinate = dfs(i, j);
+                int[] coordinate = bfs(i, j);
                 if (isTest) {
                     System.out.println("farmland | coordinate: " + Arrays.toString(coordinate));
                 }
@@ -50,7 +50,7 @@ class FindAllGroupsOfFarmland {
         return result;
     }
 
-    private int[] dfs(int i, int j) {
+    private int[] bfs(int i, int j) {
         Queue<int[]> queue = new LinkedList<>();
         int[] result = new int[4];
 
