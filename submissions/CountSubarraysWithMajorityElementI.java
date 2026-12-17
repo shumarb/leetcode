@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/count-subarrays-with-majority-element-i/description/
 
-class CountSubarraysWithMajorityElementOne {
+class CountSubarraysWithMajorityElementI {
     public int countMajoritySubarrays(int[] nums, int target) {
         boolean isTest = false;
         int n = nums.length;

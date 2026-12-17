@@ -1,8 +1,9 @@
 // Question: https://leetcode.com/problems/count-valid-substrings-i/description/
 
-class CountValidSubstrings {
+class CountValidSubstringsI {
     public long countValidSubstrings(String s) {
         boolean isTest = false;
+        char[] letters = s.toCharArray();
         int left = 0;
         long result = 0;
 
@@ -10,7 +11,7 @@ class CountValidSubstrings {
             System.out.println("s: " + s + "\n----------------------------------------------------------------");
         }
         for (int right = 0; right < s.length(); right++) {
-            if (right >= 2 && s.charAt(right - 2) == 'a' && s.charAt(right - 1) == 'b' && s.charAt(right) == 'c') {
+            if (right >= 2 && letters[right - 2] == 'a' && letters[right - 1] == 'b' && letters[right] == 'c') {
                 left = right - 1;
             }
 

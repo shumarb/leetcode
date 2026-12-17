@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/adjacent-increasing-subarrays-detection-i/description/
 
-class AdjacentIncreasingSubarraysDetectionOne {
+class AdjacentIncreasingSubarraysDetectionI {
     public boolean hasIncreasingSubarrays(List<Integer> nums, int k) {
         boolean isTest = false;
 

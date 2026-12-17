@@ -1,6 +1,6 @@
-// Question:
+// Question: https://leetcode.com/problems/coin-change/description/
 
-class CoinChangeTwo {
+class CoinChangeII {
     public int change(int amount, int[] coins) {
         // 1. Edge case: 1 way to get amount of 0: not selecting any coins.
         if (amount == 0) {
