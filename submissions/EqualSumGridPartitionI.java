@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/equal-sum-grid-partition-i/description/
 
-class EqualSumGridPartitionOne {
+class EqualSumGridPartitionI {
     public boolean canPartitionGrid(int[][] grid) {
         boolean isTest = false;
         int m = grid.length;

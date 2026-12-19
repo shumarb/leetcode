@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/count-the-number-of-special-characters-i/description/
 
-class CountTheNumberOfSpecialCharactersOne {
+class CountTheNumberOfSpecialCharactersI {
     public int numberOfSpecialChars(String word) {
         boolean[] isLowerCaseLetterPresent = new boolean[26];
         boolean[] isUpperCaseLetterPresent = new boolean[26];

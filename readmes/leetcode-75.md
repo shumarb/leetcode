@@ -9,7 +9,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 23/75.
+Completed: 27/75.
 
 ## Submissions
 ### Array / String
@@ -18,6 +18,7 @@ Completed: 23/75.
 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/description/)   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MergeStringsAlternately.java) | 1ms     | 95.52% |
 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ReverseVowelsOfAString.java)  | 2ms     | 99.31% |
 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/description/)   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ReverseWordsInAString.java)   | 6ms     | 80.36% |
+| [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ProductOfArrayExceptSelf.java)                                        | 2ms     | 95.26%  |
 | [String Compression](https://leetcode.com/problems/string-compression/description/)                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/StringCompression.java)       | 1ms     | 99.90% |
 
 ### Two Pointers
@@ -25,6 +26,7 @@ Completed: 23/75.
 |-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|---------|---------|
 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/IsSubsequence.java) | 0ms     | 100.00% |
 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/description/)       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MoveZeroes.java)    | 1ms     | 99.83%  |
+| [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/description/)                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MaxNumberOfKSumPairs.java)                                            | 23ms    | 98.21%  |
 
 ### Sliding Window
 | Question                                                                                                                                                      | Submission                                                                                                            | Runtime | Rank    |
@@ -76,6 +78,12 @@ Completed: 23/75.
 | Question                                                                                                    | Submission                                                                                       | Runtime | Rank    |
 |-------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------|---------|
 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/GuessNumberHigherOrLower.java)  | 0ms     | 100.00% |
+
+### DP - 1D
+| Question                                                                            | Submission                                                                               | Runtime | Rank   |
+|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------|--------|
+| [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/description/)                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/NthTribonacciNumber.java)                                             | 0ms     | 100.00% |
+| [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/description/)                                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinCostClimbingStairs.java)                                           | 1ms     | 90.65% |
 
 ### DP - Multidimensional
 | Question                                                                            | Submission                                                                               | Runtime | Rank   |

@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/diagonal-traverse-ii/description/
 
-class DiagonalTraverseTwo {
+class DiagonalTraverseII {
     public int[] findDiagonalOrder(List<List<Integer>> nums) {
         List<List<Integer>> lists = new ArrayList<>();
         boolean isTest = false;

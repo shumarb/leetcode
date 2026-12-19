@@ -2,13 +2,19 @@
 
 class CheckIfStringIsAPrefixOfArray {
     public boolean isPrefixString(String s, String[] words) {
-        StringBuilder formedWord = new StringBuilder();
-        for (int i = 0; i < words.length; i++) {
-            formedWord.append(words[i]);
-            if (formedWord.toString().equals(s)) {
+        int index = 0;
+
+        for (String word: words) {
+            if (!s.startsWith(word, index)) {
+                return false;
+            }
+
+            index += word.length();
+            if (index == s.length()) {
                 return true;
             }
         }
+
         return false;
     }
 }

@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-i/description/
 
-class CountSubstringsThatSatisfyKConstraintsOne {
+class CountSubstringsThatSatisfyKConstraintsI {
     public int countKConstraintSubstrings(String s, int k) {
         int total = 0;
 

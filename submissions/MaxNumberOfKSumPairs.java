@@ -2,29 +2,37 @@
 
 class MaxNumberOfKSumPairs {
     public int maxOperations(int[] nums, int k) {
+        Arrays.sort(nums);
         boolean isTest = false;
         int left = 0;
+        int n = nums.length;
         int result = 0;
-        int right = nums.length - 1;
+        int right = n - 1;
 
-        Arrays.sort(nums);
+        if (isTest) {
+            System.out.println("k: " + k + "\nsorted nums: " + Arrays.toString(nums) + "\n------------------------------------------------------");
+        }
         while (left < right) {
-            long sum = (long) (nums[left] + nums[right]);
+            int sum = nums[left] + nums[right];
+
             if (sum == k) {
                 if (isTest) {
-                    System.out.println(" * found: " + nums[left] + ", " + nums[right]);
+                    System.out.println(" * remove pair | indices: [" + left + ", " + right + "] | elements: [" + nums[left] + ", " + nums[right] + "]");
                 }
-                result++;
+
                 left++;
+                result++;
                 right--;
+
             } else if (sum < k) {
                 left++;
+
             } else {
                 right--;
             }
         }
         if (isTest) {
-            System.out.println("---------------------\nresult: " + result);
+            System.out.println("------------------------------------------------------\nresult: " + result);
         }
 
         return result;

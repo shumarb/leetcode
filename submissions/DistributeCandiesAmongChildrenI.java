@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/distribute-candies-among-children-i/description/
 
-class DistributeCandiesAmongChildrenOne {
+class DistributeCandiesAmongChildrenI {
     public int distributeCandies(int n, int limit) {
         boolean isTest = false;
         int total = 0;

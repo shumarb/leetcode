@@ -2,17 +2,27 @@
 
 class NthTribonacciNumber {
     public int tribonacci(int n) {
-        int[] tribonacciNumbers = new int[38];
-        tribonacciNumbers[1] = 1;
-        tribonacciNumbers[2] = 1;
+        boolean isTest = false;
+        int current = 2;
+        int first = 0;
+        int second = 1;
+        int third = 1;
 
         if (n <= 2) {
-            return tribonacciNumbers[n];
-        }
-        for (int i = 3; i <= n; i++) {
-            tribonacciNumbers[i] = tribonacciNumbers[i - 3] + tribonacciNumbers[i - 2] + tribonacciNumbers[i - 1];
+            return n == 0 ? 0 : 1;
         }
 
-        return tribonacciNumbers[n];
+        while (current < n) {
+            if (isTest) {
+                System.out.println(" * current iteration: " + current + " | first: " + first + ", second: " + second + ", third: " + third);
+            }
+            int sum = first + second + third;
+            first = second;
+            second = third;
+            third = sum;
+            current++;
+        }
+
+        return third;
     }
 }

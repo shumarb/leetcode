@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/count-the-number-of-special-characters-ii/description/
 
-class CountTheNumberOfSpecialCharactersTwo {
+class CountTheNumberOfSpecialCharactersII {
     public int numberOfSpecialChars(String word) {
         boolean isTest = false;
         int[] firstUpper = new int[26];

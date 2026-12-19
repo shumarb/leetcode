@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/description/
 
-class FinalArrayStateAfterKMultiplicationOperationsOne {
+class FinalArrayStateAfterKMultiplicationOperationsI {
     public int[] getFinalState(int[] nums, int k, int multiplier) {
         boolean isTest = false;
         PriorityQueue<int[]> minHeap = new PriorityQueue<>(
