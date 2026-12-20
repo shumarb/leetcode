@@ -32,7 +32,7 @@ Completed: 14/73.
 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/description/)                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/RemoveNodesFromLinkedList.java)                      | 7ms     | 73.29%  |
 | [Shortest Unsorted Continuous Array](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/description/)                                  | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ShortestUnsortedContinuousArray.java)                | 1ms     | 86.01%  |
 | [Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/description/)                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SmallestSubsequenceOfDistinctCharacters.java)        | 2ms     | 98.45%  |
-| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/description/)                                                             | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SumOfSubarrayRanges.java)                            | 16ms    | 80.24%  |
+| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/description/)                                                             | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/SumOfSubarrayRanges.java)                            | 16ms    | 88.90%  |
 
 ### Hard
 | Question                                                                                                              | Submission                                                                                           | Runtime | Rank   |

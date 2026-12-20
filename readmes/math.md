@@ -1,3 +1,4 @@
+
 # Math
 
 ## Overview
@@ -79,7 +80,7 @@ Completed: 234/712.
 | [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/description/)                                                                    | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindIfDigitGameCanBeWon.java)                                | 0ms     | 100.00% |
 | [Find the Child Who Has the Ball After K Seconds](https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds/description/)                                | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheChildWhoHasTheBallAfterKSeconds.java)                 | 0ms     | 100.00% |
 | [Find the K-Beauty of a Number](https://leetcode.com/problems/find-the-k-beauty-of-a-number/description/)                                                                    | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheKBeautyOfANumber.java)                                | 1ms     | 40.75%  |
-| [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/description/)                                              | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheKthCharacterInStringGameOne.java)                     | 4ms     | 56.59%  |
+| [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/description/)                                              | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheKthCharacterInStringGameI.java)                     | 4ms     | 51.30%  |
 | [Find the Key of the Numbers](https://leetcode.com/problems/find-the-key-of-the-numbers/description/)                                                                        | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheKeyOfTheNumbers.java)                                 | 1ms     | 94.40%  |
 | [Find the Maximum Achievable Number](https://leetcode.com/problems/find-the-maximum-achievable-number/description/)                                                          | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindTheMaximumAchievableNumber.java)                         | 1ms     | 100.00% |
 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/description/)                                                                                  | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/FindThePivotInteger.java)                                    | 1ms     | 70.60%  |

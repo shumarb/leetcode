@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/description/
 
-class FindTheKthCharacterInStringGameOne {
+class FindTheKthCharacterInStringGameI {
     public char kthCharacter(int k) {
         boolean isTest = false;
         StringBuilder word = new StringBuilder();

@@ -1,6 +1,6 @@
 // Question: https://leetcode.com/problems/find-the-integer-added-to-array-i/description/
 
-class FindTheIntegerAddedToArrayOne {
+class FindTheIntegerAddedToArrayI {
     public int addedInteger(int[] nums1, int[] nums2) {
         int minimum1 = Integer.MAX_VALUE;
         int minimum2 = Integer.MAX_VALUE;
