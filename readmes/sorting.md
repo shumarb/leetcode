@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 200/542.
+Completed: 201/542.
 
 ## Submissions
 ### Easy
@@ -70,8 +70,9 @@ Completed: 200/542.
 | [Minimum Amount of Time to Fill Cups](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/description/)                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumAmountOfTimeToFillCups.java)                        | 3ms     | 11.87%  |
 | [Minimum Average of Smallest and Largest Elements](https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/description/)                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumAverageOfSmallestAndLargestElements.java)           | 2ms     | 97.31%  |
 | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/description/)                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumCostOfBuyingCandiesWithDiscount.java)               | 1ms     | 100.00% |
-| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/)                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumDeletionsForAtMostKDistinctCharacters.java)         | 2ms     | 97.55%  |
+| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/)                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumDeletionsForAtMostKDistinctCharacters.java)         | 3ms     | 96.53%  |
 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/description/)     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumDifferenceBetweenHighestAndLowestOfKScores.java)    | 8ms     | 89.22%  |
+| [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/description/)                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumIndexOfAValidSplit.java)                              | 60ms    | 5.11%  |
 | [Minimum Number Game](https://leetcode.com/problems/minimum-number-game/description/)                                                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumNumberGame.java)                                    | 2ms     | 97.72%  |
 | [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/description/)                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumNumberOfMovesToSeatEveryone.java)                   | 1ms     | 100.00% |
 | [Minimum Subsequence in Non-Increasing Order](https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/description/)                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumSubsequenceInNonIncreasingOrder.java)               | 2ms     | 98.90%  |

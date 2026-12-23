@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 793/2280.
+Completed: 794/2280.
 
 ## Submissions
 ### Easy
@@ -660,6 +660,7 @@ Completed: 793/2280.
 | [Minimum Discards to Balance Inventory](https://leetcode.com/problems/minimum-discards-to-balance-inventory/description/)                                                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumDiscardsToBalanceInventory.java)                               | 3ms     | 100.00% |
 | [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/description/)                                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumDistanceBetweenThreeEqualElementsTwo.java)                     | 47ms    | 97.21%  |
 | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/description/)                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumIncrementToMakeArrayUnique.java)                               | 10ms    | 90.87%  |
+| [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/description/)                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumIndexOfAValidSplit.java)                              | 60ms    | 5.11%  |
 | [Minimum Jumps to Reach Home](https://leetcode.com/problems/minimum-jumps-to-reach-home/description/)                                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumJumpsToReachHome.java)                                         | 25ms    | 78.72%  |
 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/description/)                                                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumMovesToEqualArrayElements.java)                                | 2ms     | 94.81%  |
 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/description/)                                                                           | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinimumMovesToEqualArrayElementsII.java)                              | 10ms    | 83.73%  |
