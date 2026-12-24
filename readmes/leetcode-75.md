@@ -9,7 +9,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 27/75.
+Completed: 30/75.
 
 ## Submissions
 ### Array / String
@@ -53,6 +53,11 @@ Completed: 27/75.
 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/description/)                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/AsteroidCollision.java)        | 2ms     | 97.73%  |
 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/description/) | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/RemovingStarsFromAString.java) | 25ms    | 93.15%  |
 
+### Linked List
+| Question                                                                                                | Submission                                                                                      | Runtime | Rank    |
+|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------|---------|
+| [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/description/)                                                                             | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/DeleteTheMiddleNodeOfALinkedList.java)                                | 3ms     | 99.69%  |
+
 ### Binary Tree - DFS
 | Question                                                                                                | Submission                                                                                      | Runtime | Rank    |
 |---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------|---------|
@@ -84,11 +89,17 @@ Completed: 27/75.
 |-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------|--------|
 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/description/)                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/NthTribonacciNumber.java)                                             | 0ms     | 100.00% |
 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/description/)                                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/MinCostClimbingStairs.java)                                           | 1ms     | 90.65% |
+| [House Robber](https://leetcode.com/problems/house-robber/description/)                                                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/HouseRobber.java)                                                     | 0ms     | 100.00% |
 
 ### DP - Multidimensional
 | Question                                                                            | Submission                                                                               | Runtime | Rank   |
 |-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------|--------|
 | [Unique Paths](https://leetcode.com/problems/unique-paths/description/)                                                                                                                                   | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/UniquePaths.java)                                                     | 0ms     | 100.00% |
+
+### Bit Manipulation
+| Question                                                                            | Submission                                                                               | Runtime | Rank   |
+|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|---------|--------|
+| [Counting Bits](https://leetcode.com/problems/counting-bits/description/)                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/CountingBits.java)              | 10ms     | 6.63%     |
 
 ### Monotonic Stack
 | Question                                                                            | Submission                                                                               | Runtime | Rank   |
