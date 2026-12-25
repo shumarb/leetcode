@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 386/846.
+Completed: 387/846.
 
 ## Submissions
 ### Easy
@@ -201,6 +201,7 @@ Completed: 386/846.
 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/)                                                                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/Cashier.java)                                                      | 104ms   | 100.00% |
 | [Apply Operations to Make String Empty](https://leetcode.com/problems/apply-operations-to-make-string-empty/description/)                                                                       | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ApplyOperationsToMakeStringEmpty.java)                             | 18ms    | 93.01%  |
 | [Arithmetic Subarrays](https://leetcode.com/problems/arithmetic-subarrays/description/)                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ArithmeticSubarrays.java)                                          | 21ms    | 90.56%  |
+| [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/description/)                                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ArrayOfDoubledPairs.java)                                                | 52ms     | 52.51% |
 | [Binary String With Substrings Representing 1 to N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/description/)                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BinaryStringWithSubstringsRepresenting1ToN.java)                   | 0ms     | 100.00% |
 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/description/)                                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BinarySubarraysWithSum.java)                                       | 1ms     | 99.97%  |
 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/description/)                                                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BullsAndCows.java)                                                 | 1ms     | 100.00% |

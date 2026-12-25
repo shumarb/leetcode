@@ -10,7 +10,7 @@ All entries are sourced from my [LeetCode](https://github.com/shumarb/leetcode) 
 
 (*Note*: Rank indicates the percentage of submissions that my code outperforms in terms of runtime.)
 
-Completed: 112/486.
+Completed: 113/486.
 
 ## Submissions
 ### Easy
@@ -69,6 +69,7 @@ Completed: 112/486.
 | [Add Minimum Number of Rungs](https://leetcode.com/problems/add-minimum-number-of-rungs/description/)                                                                 | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/AddMinimumNumberOfRungs.java)                           | 1ms     | 100.00% |
 | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/description/)                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/AdvantageShuffle.java)                                  | 76ms    | 25.33%  |
 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/description/)                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/AppendCharactersToStringToMakeSubsequence.java)         | 4ms     | 97.04%  |
+| [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/description/)                                                                                                                         | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/ArrayOfDoubledPairs.java)                                                | 52ms     | 52.51% |
 | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/description/)                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BalanceABinarySearchTree.java)                          | 2ms     | 95.99%  |
 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/description/)                                                                               | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BoatsToSavePeople.java)                                 | 6ms     | 98.19%  |
 | [Broken Calculator](https://leetcode.com/problems/broken-calculator/description/)                                                                                     | [Java](https://github.com/shumarb/leetcode/blob/main/submissions/BrokenCalculator.java)                                  | 0ms     | 100.00% |
